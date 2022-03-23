@@ -8,7 +8,7 @@ The theme is based off the dark/gloomy look and feel of the Raccoon City Police 
 
 ![2tyH4JvhHprt95jBntPyBZ](https://user-images.githubusercontent.com/72184696/159604277-46316659-c451-401c-91c2-1c1c14d143be.jpg)
 
-## Q&A:## 
+Q&A:
 
 **Where is the place of this world? **
 
