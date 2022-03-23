@@ -1,4 +1,4 @@
-## THEME AND INSPIRATION## 
+THEME AND INSPIRATION
 
 The theme is based off the dark/gloomy look and feel of the Raccoon City Police Department from Resident Evil 2, and it will (hopefully) guide the player (who's been locked within the (undecided city name)Police Department) through the building taken over by demons and cryptids of the night, and eventually down a sewer-like area where the final boss will be, and thus, will give the player a chance to escape the Police Department once and for all. 
 
