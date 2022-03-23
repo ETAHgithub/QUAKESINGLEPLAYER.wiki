@@ -10,27 +10,28 @@ The theme is based off the dark/gloomy look and feel of the Raccoon City Police 
 
 Q&A:
 
-**Where is the place of this world? **
+****Where is the place of this world? ****
 
 
 in a (undecided) city (probably Chicago or Detroit honestly, because that's where I believe demons from another dimension would clap first) taken over by demons, you must fight your way through a Police Department building and Underground Sewer System you find yourself trapped in, with very little options left to escape, will you make it out alive? or will you fall to hellish enemies from another world? 
 
-**What is about to happen? **
+****What is about to happen? ****
 
 
 prepare to kill demons and meet some anomalies
 
-**what here is powerful or valuable? **
+
+****what here is powerful or valuable? ****
 
 
 you're gonna definitely need some top tier weapons for this one, especially for that _that one guy  _ but don't worry about him :)
 
-**where is the toilet? **
+****where is the toilet? ****
 
 
 trust me, there will be one, and things are gonna get **pretty shitty.**
 
-**what is the architectural style? **
+****what is the architectural style? ****
 
 
 it'll be heavily focused on an industrial/city/urban aesthetic. 
