@@ -1,4 +1,4 @@
-# RANGED
+##  RANGED
 an Enemy and stands and shoots at the player 
 examples: Enforcer, Grunt, Scrag, Fiend
 
