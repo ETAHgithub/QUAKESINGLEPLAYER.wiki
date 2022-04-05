@@ -54,3 +54,7 @@ Underground: Melee Enemies and Heavy Enemies
 
 Boss: Boss Enemy
 
+# Bubble Diagram
+
+![Bubble](https://user-images.githubusercontent.com/72184696/161856436-ec0f4ad8-8900-415f-944a-ac42edf055b6.PNG)
+
