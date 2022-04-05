@@ -1,4 +1,4 @@
-I made the following portions of my map to represent and reflect my theme for my single player map experience in Quake. 
+I made the following portions of my map to represent and reflect my theme for my single player map experience in Quake. The info goes as follows: Areas, Narrative, Gameplay, then the Bubble Diagram, which will help you get a better understanding of my original concept.
 
 # Gate 
 ....
@@ -30,6 +30,14 @@ prepare to kill demons and meet some anomalies
 
 you're gonna definitely need some top tier weapons for this one, especially for that _that one guy _ but don't worry about him :)
 
+****where is the toilet? ****
+
+trust me, there will be one, and things are gonna get pretty shitty.
+
+****what is the architectural style? ****
+
+it'll be heavily focused on an industrial/city/urban aesthetic.
+
 # Gameplay
 
 Gate: Start of Level/Safe/Light Weaponry 
@@ -44,11 +52,5 @@ Sewers: Ranged Enemies and Melee Enemies
 
 Underground: Melee Enemies and Heavy Enemies
 
-Boss: Boss 
-****where is the toilet? ****
+Boss: Boss Enemy
 
-trust me, there will be one, and things are gonna get pretty shitty.
-
-****what is the architectural style? ****
-
-it'll be heavily focused on an industrial/city/urban aesthetic.
