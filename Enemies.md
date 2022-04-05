@@ -1,16 +1,16 @@
-##  RANGED
+#  RANGED
 an Enemy and stands and shoots at the player 
 examples: Enforcer, Grunt, Scrag, Fiend
 
 
-## Melee 
+#  Melee 
 Enemy attacks with a weapon
 examples: Ogre, Death Knight
 
-### Swarmer
+#  Swarmer
 low impact enemy, good in swarms.
 examples: Zombie, Rotweilers
  
-### Heavy 
+#  Heavy 
 tough enemies, takes a lot of hits to kill.
 Shambler, 
