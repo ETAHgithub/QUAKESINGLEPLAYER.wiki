@@ -1,20 +1,10 @@
 # Player Character Metrics 
-
-    How many Quake units for your narrowest path you want to use?
-    How wide is the standard path?
-    How wide are standard doorways?
-    What is the height and width of standard cover?
-    How tall is a standard jump up?
-    How far is a standard jump forward (should feel natural and easy)
-    How far is a difficult jump forward (used sparingly or never)
-    How tall is your stair step height? The player should be able to run up it and it should look correct.
-    How steep of a walkable ramp do you want to use?
-    How tall are ceilings in a basic hallway / room?
-    How tall are ceilings in a confined hallway / small room?
-    How long is a short hallway / small room?
-    How long is a long hallway / big room?
+The following is information and visual keys in regards to my level design: 
 
 # Level Information 
-Explain (briefly) what you did to test and decide on your metrics:
-
-Screenshots: 
+I set up the spawn area and the first area and just tested that, because this is what the player will literally experience first, and if that section isn't made well enough, it sets the tone for the rest of the level, as everything connects back to the first portion. I wanted to promote exploration, and while no doors are set up, you can see where I wanted to guide the player, and what interactions I wanted them to have when going into this map.
+ 
+Screenshots:
+![SS1](https://user-images.githubusercontent.com/72184696/164027880-190035e2-f036-42ca-9a42-23c52e046944.PNG)
+![ss2](https://user-images.githubusercontent.com/72184696/164027889-4a477cf1-dc23-48b5-aa89-5adac330ca34.PNG)
+ 
