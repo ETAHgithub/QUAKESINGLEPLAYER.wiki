@@ -8,6 +8,6 @@ I set up the spawn area and the first area and just tested that, because this is
 Screenshots:
 ![mainroom](https://user-images.githubusercontent.com/72184696/164126397-615cb95f-f45f-4227-bee2-84b60e94d1af.PNG)
 ![spawn](https://user-images.githubusercontent.com/72184696/164126248-c79edc92-6f6f-4f10-aad7-c742557cbe9c.PNG)
-![alley](https://user-images.githubusercontent.com/72184696/164126257-a48f6396-2b86-4d6d-a85b-eab921946ed0.PNG)
+![alleyway2](https://user-images.githubusercontent.com/72184696/164127552-4b572b7a-a809-49c5-ae8b-d4c5fa0fc578.PNG)
 ![hallways](https://user-images.githubusercontent.com/72184696/164126261-9a781c4a-186c-45fa-8a6c-20827de36213.PNG)
  
