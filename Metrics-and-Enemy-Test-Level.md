@@ -1,4 +1,4 @@
-# Player Character Metrics (Enforcer Test Room for  this first section) 
+# Player Character Metrics (Enforcer Test Room) 
 ![testroom](https://user-images.githubusercontent.com/72184696/164126951-ae492187-0915-4036-9f7b-f34c1c0a933a.PNG)
 
 
