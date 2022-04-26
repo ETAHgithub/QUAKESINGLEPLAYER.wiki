@@ -2,10 +2,4 @@ I ended up greyboxing the beginning segment of my level, with the player enterin
 
 Video Link here: 
 
-<object width="425" height="350">
-  <param name="movie" value="https://www.youtube.com/watch?v=b4GbIbQPeQ0" />
-  <param name="wmode" value="transparent" />
-  <embed src="https://www.youtube.com/watch?v=b4GbIbQPeQ0"
-         type="application/x-shockwave-flash"
-         wmode="transparent" width="425" height="350" />
-</object>
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=b4GbIbQPeQ0)](https://www.youtube.com/watch?v=b4GbIbQPeQ0)
