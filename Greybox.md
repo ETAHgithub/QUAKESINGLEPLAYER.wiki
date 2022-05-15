@@ -2,4 +2,4 @@ I ended up greyboxing the beginning segment of my level, with the player enterin
 
 Video Link here: 
 
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=GXgyxnqqujs)](https://youtu.be/GXgyxnqqujs)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=b4GbIbQPeQ0)](https://youtu.be/b4GbIbQPeQ0)
